@@ -1,0 +1,35 @@
+.container {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 15px;
+}
+
+header span {
+    display: inline;
+}
+
+.menu a {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 8px;
+    margin: 3px;
+    text-decoration: none;
+}
+
+.account a {
+    float: left;
+    background-color: lightgreen;
+    padding: 8px;
+    margin: 3px;
+    text-decoration: none;
+}
+
+.clear {
+    clear: both;
+}
